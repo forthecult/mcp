@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "forthecult": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@forthecult/mcp"],
+      "env": {
+        "FORTHECULT_API_BASE_URL": "https://forthecult.store/api"
+      }
+    }
+  }
+}
