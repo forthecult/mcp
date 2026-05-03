@@ -1,6 +1,6 @@
 # For the Cult MCP — public documentation
 
-This repository holds **integration documentation and examples** for the **`@forthecult/mcp`** server. The runnable server, Dockerfile, and Railway deploy live in the private **`bythecult/mcp`** repository.
+This repository holds **integration documentation and examples** for the **`@forthecult/mcp`** server. The runnable server, Dockerfile, and Railway deploy live in the private **`bythecult/mcp-railway-deploy`** repository.
 
 ## Quick reference
 
